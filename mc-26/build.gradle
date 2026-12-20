@@ -4,7 +4,7 @@ plugins {
 
 def mcVersion = '26.1.2'
 
-version = "${mod_version}+26.1-26.3"
+version = "${mod_version}+26.1-26.4"
 group = maven_group
 base { archivesName = archives_base_name }
 
@@ -19,7 +19,7 @@ dependencies {
 processResources {
     def resourceProperties = [
         version: project.version,
-        minecraft_version: '>=26.1 <26.4',
+        minecraft_version: '>=26.1 <26.5',
         java_version: 25
     ]
     inputs.properties resourceProperties
